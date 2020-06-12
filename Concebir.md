@@ -1,4 +1,4 @@
-**#  PetSociety**
+# PetSociety
 
 **## Diagrama de Espina de Pescado**
 
