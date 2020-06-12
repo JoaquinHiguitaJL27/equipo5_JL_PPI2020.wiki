@@ -49,10 +49,10 @@ Es un servicio para veterinarias del área metropolitana que desean apoyar las p
 
 ### Interesados
 
-* ## Veterinarias:
+* ### Veterinarias:
 Usuario interesado en repartir información y ayuda para el bien de los animales
 
-* ## Dueños de mascotas:
+* ### Dueños de mascotas: 
 Usuario que recibe la información dada por la veterinaria para poder saber cuando debe bañar a su mascota, sus cuidados, su posible enfermedad, etc.
 
 ### Necesidades
