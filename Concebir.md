@@ -1,7 +1,7 @@
 # PetSociety
 
 ## Diagrama de Espina de Pescado
-
+![](https://drive.google.com/file/d/102AjgY9ariOb4qxjCao8eIcO65GLRqr1/view?usp=sharing)
 
 ## Declaración de la situación del problema
 
