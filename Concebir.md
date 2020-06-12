@@ -2,7 +2,7 @@
 
 ## Diagrama de Espina de Pescado
 
-![](Espina de pescado.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Espina%20de%20pescado.PNG)
 
 ## Declaración de la situación del problema
 
