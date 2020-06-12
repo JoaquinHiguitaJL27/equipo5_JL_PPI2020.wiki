@@ -1,1 +1,9 @@
-Welcome to the equipo5_JL_PPI2020 wiki!
+# PetSociety
+
+Resumen del proyecto
+ 
+
+## Autores
+* Joaquín Higuita Lopez
+* David Castañeda Quintero
+* Sebastián Parra Lopera
