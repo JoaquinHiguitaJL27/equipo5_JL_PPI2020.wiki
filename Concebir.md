@@ -19,30 +19,30 @@ En Medellín es muy común ver mascotas abandonas, las cuales han pasado por el 
 ### Disponibilidad:Disponibilidad dependiente de la empresa
 ### Objetivos: Es el usuario final por lo tanto necesita el sistema lo más pronto posible, debe poseer facilidad de operación y cumplir con los requisitos propuestos.
 
-**### Nombre:** Usuario final
-**### Función:** Usuario
-**### Relevancia**: Alta
-**### Rol en el sistema:** Utilizar el sistema
-**### Contacto:** nombreusuario@gmail.com
-**### Responsabilidades:** Preguntar de sobre el cuidado y la necesidad de su mascota.
-**###Conocimientos:** Permite el que la aplicación tenga una función y sirva para algo.
-**### Disponibilidad:**Disponibilidad dependiente del usuario
-**### Objetivos:**Es el usuario final por lo tanto necesita el sistema lo más pronto posible, debe poseer facilidad de operación y cumplir con los requisitos propuestos.
+### Nombre:Usuario final
+### Función: Usuario
+### Relevancia: Alta
+### Rol en el sistema: Utilizar el sistema
+### Contacto: nombreusuario@gmail.com
+### Responsabilidades:** Preguntar de sobre el cuidado y la necesidad de su mascota.
+###Conocimientos: Permite el que la aplicación tenga una función y sirva para algo.
+### Disponibilidad:Disponibilidad dependiente del usuario
+### Objetivos:Es el usuario final por lo tanto necesita el sistema lo más pronto posible, debe poseer facilidad de operación y cumplir con los requisitos propuestos.
 
-**### Nombre:**Creador
-**### Función:**Administrador del sistema y sus usuarios
-**### Relevancia**:Alta
-**### Rol en el sistema:**Controlar la aplicación y el manejo de datos
-**### Contacto:**Pet.society@gmail.com
-**### Responsabilidades:**Administrar la aplicación y ver que no haya problemas con la comunicación empresa – usuario, además de manejar la base de datos.
-**### Conocimientos:**El correcto funcionamiento de la aplicación, además de que su uso sea sencillo.
-**### Disponibilidad:**Disponibilidad dependiente de la empresa
-**### Objetivos:**Es el creador, por lo tanto debe entregar rápido su aplicación y con un uso accesible sin problemas. 
+### Nombre:Creador
+### Función:Administrador del sistema y sus usuarios
+### Relevancia:Alta
+### Rol en el sistema:Controlar la aplicación y el manejo de datos
+### Contacto:Pet.society@gmail.com
+### Responsabilidades:Administrar la aplicación y ver que no haya problemas con la comunicación empresa – usuario, además de manejar la base de datos.
+### Conocimientos:El correcto funcionamiento de la aplicación, además de que su uso sea sencillo.
+### Disponibilidad:Disponibilidad dependiente de la empresa
+### Objetivos:Es el creador, por lo tanto debe entregar rápido su aplicación y con un uso accesible sin problemas. 
 
 ## Visión del Producto
 Es un servicio para veterinarias del área metropolitana que desean apoyar las personas que poseen mascotas aportándole cuidados y sugerencias para el cuidado de su animal, se llama PetSociety y es una app que permitirá un contacto directo entre una veterinaria y un usuario, busca informar a los usuarios sobre los cuidados y supervisiones físicas y emocionales que deben tener todos los animales, permite seleccionar si su mascota es perro o gato y ya te muestra varios tipos de cuidados y sugerencias, luego tendrás el número y correo para la comunicación
 
-##Tablero de la visión del producto
+## Tablero de la visión del producto
 
 ### Visión
 Es un servicio para veterinarias del área metropolitana que desean apoyar las personas que poseen mascotas aportándole cuidados y sugerencias para el cuidado de su animal, se llama PetSociety y es una app que permitirá un contacto directo entre una veterinaria y un usuario, busca informar a los usuarios sobre los cuidados y supervisiones físicas y emocionales que deben tener todos los animales, permite seleccionar si su mascota es perro o gato y ya te muestra varios tipos de cuidados y sugerencias, luego tendrás el numero y correo para la comunicación
