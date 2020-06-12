@@ -2,7 +2,7 @@
 
 ## Diagrama de Espina de Pescado
 
-![](file:///C:/Users/USUARIO/Desktop/Espina%20de%20pescado.webp)
+
 
 ## Declaración de la situación del problema
 
