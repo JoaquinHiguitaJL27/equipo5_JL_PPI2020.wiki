@@ -2,7 +2,7 @@
 
 ## Diagrama de Espina de Pescado
 
-
+![](Espina de pescado.PNG)
 
 ## Declaración de la situación del problema
 
