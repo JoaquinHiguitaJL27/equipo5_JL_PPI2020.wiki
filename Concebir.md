@@ -25,7 +25,7 @@ En Medellín es muy común ver mascotas abandonas, las cuales han pasado por el 
 ### Rol en el sistema: Utilizar el sistema
 ### Contacto: nombreusuario@gmail.com
 ### Responsabilidades:** Preguntar de sobre el cuidado y la necesidad de su mascota.
-###Conocimientos: Permite el que la aplicación tenga una función y sirva para algo.
+### Conocimientos: Permite el que la aplicación tenga una función y sirva para algo.
 ### Disponibilidad:Disponibilidad dependiente del usuario
 ### Objetivos:Es el usuario final por lo tanto necesita el sistema lo más pronto posible, debe poseer facilidad de operación y cumplir con los requisitos propuestos.
 
@@ -49,39 +49,39 @@ Es un servicio para veterinarias del área metropolitana que desean apoyar las p
 
 ### Interesados
 
-### Veterinarias:
+* ## Veterinarias:
 Usuario interesado en repartir información y ayuda para el bien de los animales
 
-### Dueños de mascotas:
+* ## Dueños de mascotas:
 Usuario que recibe la información dada por la veterinaria para poder saber cuando debe bañar a su mascota, sus cuidados, su posible enfermedad, etc.
 
 ### Necesidades
 
-Crear un aplicativo para dar ayudas a los usuarios con mascotas
+* Crear un aplicativo para dar ayudas a los usuarios con mascotas
 
-Conocer fácilmente las fechas de las vacunas, el mejor dia para duchar y limpiar su mascota, sugerencias para su comida, etc.
+* Conocer fácilmente las fechas de las vacunas, el mejor dia para duchar y limpiar su mascota, sugerencias para su comida, etc.
 
-Mejorar el conocimiento que poseen las personas sobre el cuidado de ,los animales
+* Mejorar el conocimiento que poseen las personas sobre el cuidado de ,los animales
 
 ### Características del Producto
 
-Permitir crear un  calendario que permite tener control sobre la mascota
+* Permitir crear un  calendario que permite tener control sobre la mascota
 
-Permitir al usuario escoger si su mascota es perro o gato.
+* Permitir al usuario escoger si su mascota es perro o gato.
 
-Permitir al usuario comunicarse con la veterinaria por medio del correo.
+* Permitir al usuario comunicarse con la veterinaria por medio del correo.
 
-Crear reuniones sincrónicas con la veterinaria para unas ayudas más concretas.
+* Crear reuniones sincrónicas con la veterinaria para unas ayudas más concretas.
 
 ### Beneficios
 
-Brindar ayudas para los usuarios con las mascotas.
+* Brindar ayudas para los usuarios con las mascotas.
 
-Disminuir el abandono y muerte de las mascotas.
+* Disminuir el abandono y muerte de las mascotas.
 
-Motivar a las personas a no a abandonar a las mascotas en la calle.
+* Motivar a las personas a no a abandonar a las mascotas en la calle.
 
-Hacer caer en conciencia a las personas de que los animales también tienen sentimientos.
+* Hacer caer en conciencia a las personas de que los animales también tienen sentimientos.
 
 
 
