@@ -10,3 +10,4 @@ Es un servicio para veterinarias del área metropolitana que desean apoyar las p
 * David Castañeda Quintero
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/david.jpeg)
 * Sebastián Parra Lopera
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/sebas.jpeg)
