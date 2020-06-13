@@ -1,12 +1,12 @@
 # PetSociety
-
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/PetSociety.jpg)
 ## Diagrama de Espina de Pescado
 
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Espina%20de%20pescado.PNG)
 
 ## Declaración de la situación del problema
 
-En Medellín es muy común ver mascotas abandonas, las cuales han pasado por el maltrato y el mal cuidado de sus dueños, lo cual preocupa mucho a la sociedad debido a que el cuidado de las mascotas debe ser constante, puesto que un animal domesticado no es capaz de defenderse por sí solo debido a que perdió su instinto salvaje… el ser humano se convierte en su protector y cuidador, por ende debe estar muy pendiente de las necesidades del animal. Las personas que no entienden que un animal domesticado no es capaz de hacer las cosas por sí solo, necesitando su ayuda para alimentarse y tener un buen aseo, pero en el mundo como tal hay gente cruel que adquieren mascotas para olvidar alimentarlas o solo porque no tienen los recursos para hacerlo, aunque no falta el que solo la adquiere para maltratarla o colocarla a pelear, en el caso de los bulldogs, en sí colocarla en peligro sea para beneficio propio o no, también hay personas que simplemente se aburren de ellas y deciden abandonarlas. Y resultado se tiene la necesidad de aumentar la información sobre cuidado de los animales y hacer caer en la cuenta de todo lo que sufren las mascotas enfermas, maltratadas y abandonadas.
+En Medellín es muy común ver mascotas abandonadas, las cuales han pasado por el maltrato y el mal cuidado de sus dueños, puesto que un animal domesticado no es capaz de defenderse por sí solo debido a que perdió su instinto salvaje…  Las mascotas necesitan ayuda para alimentarse, tener un buen aseo y en si otras cosas como las medicinas necesarias, En resultado a esto se tiene la necesidad de aumentar la información sobre cuidado de los animales y hacer caer en cuenta de todo lo que sufren las mascotas enfermas, maltratadas y abandonadas.
 
 ## Identificación de los interesados
 
