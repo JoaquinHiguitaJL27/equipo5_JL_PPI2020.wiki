@@ -10,7 +10,7 @@ En Medellín es muy común ver mascotas abandonadas, las cuales han pasado por e
 
 ## Identificación de los interesados
 <table>
-
+<tr>
 <td> ### Nombre: Veterinario </td>
 <td> ### Función:Administrador del sistema </td>
 <td> ### Relevancia: Alta </td>
@@ -20,6 +20,7 @@ En Medellín es muy común ver mascotas abandonadas, las cuales han pasado por e
 <td> ### Conocimientos:El conocimiento que este aporta sobre el cuidado y necesidades de las mascotas. </td>
 <td> ### Disponibilidad:Disponibilidad dependiente de la empresa </td>
 <td> ### Objetivos: Es el usuario final por lo tanto necesita el sistema lo más pronto posible, debe poseer facilidad de operación y cumplir con los requisitos propuestos. </td>
+</tr>
 </table>
 ### Nombre:Usuario final
 ### Función: Usuario
