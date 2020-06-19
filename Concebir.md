@@ -9,19 +9,17 @@
 En Medellín es muy común ver mascotas abandonadas, las cuales han pasado por el maltrato y el mal cuidado de sus dueños, puesto que un animal domesticado no es capaz de defenderse por sí solo debido a que perdió su instinto salvaje…  Las mascotas necesitan ayuda para alimentarse, tener un buen aseo y en si otras cosas como las medicinas necesarias, En resultado a esto se tiene la necesidad de aumentar la información sobre cuidado de los animales y hacer caer en cuenta de todo lo que sufren las mascotas enfermas, maltratadas y abandonadas.
 
 ## Identificación de los interesados
-<table>
-<tr>
-<td> ### Nombre: Veterinario </td>
-<td> ### Función:Administrador del sistema </td>
-<td> ### Relevancia: Alta </td>
-<td> ### Rol en el sistema: Controlar la aplicación </td>
-<td> ### Contacto: nombreempresa@gmail.com </td>
-<td> ### Responsabilidades: Administrar la aplicación y resolver las inquietudes que tenga cualquier usuario frente a su mascota. </td>
-<td> ### Conocimientos:El conocimiento que este aporta sobre el cuidado y necesidades de las mascotas. </td>
-<td> ### Disponibilidad:Disponibilidad dependiente de la empresa </td>
-<td> ### Objetivos: Es el usuario final por lo tanto necesita el sistema lo más pronto posible, debe poseer facilidad de operación y cumplir con los requisitos propuestos. </td>
-</tr>
-</table>
+
+### Nombre: Veterinario  
+### Función:Administrador del sistema  
+### Relevancia: Alta 
+### Rol en el sistema: Controlar la aplicación 
+### Contacto: nombreempresa@gmail.com 
+### Responsabilidades: Administrar la aplicación y resolver las inquietudes que tenga cualquier usuario frente a su mascota. 
+### Conocimientos:El conocimiento que este aporta sobre el cuidado y necesidades de las mascotas. 
+### Disponibilidad:Disponibilidad dependiente de la empresa 
+### Objetivos: Es el usuario final por lo tanto necesita el sistema lo más pronto posible, debe poseer facilidad de operación y cumplir con los requisitos propuestos. 
+
 ### Nombre:Usuario final
 ### Función: Usuario
 ### Relevancia: Alta
