@@ -2,7 +2,7 @@
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/PetSociety.jpg)
 ## Diagrama de Espina de Pescado
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Espina%20de%20pescado.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Espina%20de%20pescado2.0.PNG)
 
 ## Declaración de la situación del problema
 
