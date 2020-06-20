@@ -18,7 +18,7 @@ En Medellín es muy común ver mascotas abandonadas, las cuales han pasado por e
 ### Responsabilidades: Administrar la aplicación y resolver las inquietudes que tenga cualquier usuario frente a su mascota. 
 ### Conocimientos:El conocimiento que este aporta sobre el cuidado y necesidades de las mascotas. 
 ### Disponibilidad:Disponibilidad dependiente de la empresa 
-### Objetivos: Es el usuario final por lo tanto necesita el sistema lo más pronto posible, debe poseer facilidad de operación y cumplir con los requisitos propuestos. (no deberia ser poseer facilidad... Entonces deberia ser poseer los conocmientos para la operacion)
+### Objetivos:Como es el administrador, deberá poseer los conocimientos necesarios para poder resolver dudas de los usuarios finales, entre otros requisitos.
 
 ### Nombre:Usuario final
 ### Función: Usuario
@@ -28,7 +28,7 @@ En Medellín es muy común ver mascotas abandonadas, las cuales han pasado por e
 ### Responsabilidades: Preguntar de sobre el cuidado y la necesidad de su mascota.
 ### Conocimientos: Permite el que la aplicación tenga una función y sirva para algo.
 ### Disponibilidad:Disponibilidad dependiente del usuario
-### Objetivos:(Es el usuario final por lo tanto necesita el sistema lo más pronto posible, debe poseer facilidad de operación y cumplir con los requisitos propuestos.)
+### Objetivos:Como es el usuario su objetivo es poder ingresar a la aplicación y ter una buena experiencia con las funciones que contiene.
 
 ### Nombre:Creador
 ### Función:Administrador del sistema y sus usuarios
@@ -38,20 +38,20 @@ En Medellín es muy común ver mascotas abandonadas, las cuales han pasado por e
 ### Responsabilidades:Administrar la aplicación y ver que no haya problemas con la comunicación empresa – usuario, además de manejar la base de datos.
 ### Conocimientos:El correcto funcionamiento de la aplicación, además de que su uso sea sencillo.
 ### Disponibilidad:Disponibilidad dependiente de la empresa
-### Objetivos:Es el creador, por lo tanto debe entregar rápido su aplicación y con un uso accesible sin problemas. crear una aplicacion con facil manejo y cumpli requisitos))
+### Objetivos:Crear una aplicación con un fácil accesibilidad y manejo, cumpliendo con los requisitos propuestos.
 
 ## Visión del Producto
-Es un servicio para veterinarias del área metropolitana que desean apoyar las personas que poseen mascotas aportándole cuidados y sugerencias para el cuidado de su animal, se llama PetSociety y es una app que permitirá un contacto directo entre una veterinaria y un usuario, busca informar a los usuarios sobre los cuidados y supervisiones físicas y emocionales que deben tener las mascotas, permite seleccionar si su mascota es perro o gato y ya te muestra varios tipos de cuidados y sugerencias, luego tendrás un chat directo con el administrador
+Es un servicio para veterinarias del área metropolitana que desean apoyar las personas que poseen mascotas aportándole cuidados y sugerencias para el cuidado de su animal, se llama PetSociety y es una app que permitirá un contacto directo entre una veterinaria y un usuario, busca informar a los usuarios sobre los cuidados y supervisiones físicas y emocionales que deben tener las mascotas, permite seleccionar si su mascota es perro o gato y ya te muestra varios tipos de cuidados y sugerencias, luego tendrás un chat directo con el administrador.
 
 ## Tablero de la visión del producto
 
 ### Visión
-Es un servicio para veterinarias del área metropolitana que desean apoyar las personas que poseen mascotas aportándole cuidados y sugerencias para el cuidado de su animal, se llama PetSociety y es una app que permitirá un contacto directo entre una veterinaria y un usuario, busca informar a los usuarios sobre los cuidados y supervisiones físicas y emocionales que deben tener todos los animales, permite seleccionar si su mascota es perro o gato y ya te muestra varios tipos de cuidados y sugerencias, luego tendrás el numero y correo para la comunicación
+Es un servicio para veterinarias del área metropolitana que desean apoyar las personas que poseen mascotas aportándole cuidados y sugerencias para el cuidado de su animal, se llama PetSociety y es una app que permitirá un contacto directo entre una veterinaria y un usuario, busca informar a los usuarios sobre los cuidados y supervisiones físicas y emocionales que deben tener todos los animales, permite seleccionar si su mascota es perro o gato y ya te muestra varios tipos de cuidados y sugerencias, luego tendrás el numero y correo para la comunicación.
 
 ### Interesados
 
 * ### Veterinarias:
-Usuario interesado en repartir información y ayuda para el bien de las mascotas
+Usuario interesado en utilizar la aplicación para ayudar a dueños de mascotas con más efectividad. 
 
 * ### Dueños de mascotas: 
 Usuario que recibe la información dada por la veterinaria para poder saber cuando debe bañar a su mascota, sus cuidados, posibles enfermedades, etc.
@@ -62,17 +62,17 @@ Usuario que recibe la información dada por la veterinaria para poder saber cuan
 
 * Conocer fácilmente las fechas de las vacunas, el mejor dia para duchar y limpiar su mascota, sugerencias para su comida, etc.
 
-* Mejorar el conocimiento que poseen las personas sobre el cuidado de ,los animales
+* Mejorar el conocimiento que poseen las personas sobre el cuidado de los animales
 
-### Características del Producto **reaccion
+### Características del Producto 
 
-* Permitir crear un  calendario que permite tener control sobre la mascota
+* Permite crear un  calendario para tener control de la mascota
 
-* Permitir al usuario escoger si su mascota es perro o gato.
+* Permite al usuario escoger si su mascota es perro o gato.
 
-* Permitir al usuario comunicarse con la veterinaria por medio del correo.
+* Permite al usuario comunicarse con la veterinaria por medio de un chat directo en la aplicación
 
-* Crear reuniones sincrónicas con la veterinaria para unas ayudas más concretas.
+* Permite crear reuniones sincrónicas con la veterinaria para unas ayudas más concretas, en el horario establecido de trabajo.
 
 ### Beneficios
 
