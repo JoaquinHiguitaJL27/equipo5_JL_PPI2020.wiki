@@ -84,5 +84,7 @@ Usuario que recibe la información dada por la veterinaria para poder saber cuan
 
 * Hacer caer en conciencia a las personas de que los animales también tienen sentimientos.
 
+### Validaciones
+
 
 
