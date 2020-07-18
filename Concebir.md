@@ -86,5 +86,5 @@ Usuario que recibe la información dada por la veterinaria para poder saber cuan
 
 ### Validaciones
 
-
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Foto%20validacion%20con%20usuarios.PNG)
 
