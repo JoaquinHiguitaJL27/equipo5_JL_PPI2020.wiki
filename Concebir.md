@@ -1,5 +1,7 @@
 # PetSociety
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/PetSociety.jpg)
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Logopa.jpeg)
+
 ## Diagrama de Espina de Pescado
 
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Espina%20de%20pescado2.0.PNG)
