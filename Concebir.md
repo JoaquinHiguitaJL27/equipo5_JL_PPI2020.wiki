@@ -12,14 +12,22 @@ En Medellín es muy común ver mascotas abandonadas, las cuales han pasado por e
 
 | Identificación de los interesados |
 | ------------- | ------------- |
-| Nombre | Veterinario   |
-| Función | Administrador del sistema  |
+| Nombre | Veterinario |
+| ------------- | ------------- |
+| Función | Administrador del sistema |
+| ------------- | ------------- |
 | Relevancia | Alta |
+| ------------- | ------------- |
 | Rol en el sistema | Controlar la aplicación en cuanto a su cargo |
+| ------------- | ------------- |
 | Contacto | nombreempresa@gmail.com |
+| ------------- | ------------- |
 | Responsabilidades | Administrar la aplicación, brindar ayuda informativa a los dueños de mascotas y vender sus productos |
+| ------------- | ------------- |
 | Conocimientos | El conocimiento que este aporta sobre el cuidado y necesidades de las mascotas |
+| ------------- | ------------- |
 | Disponibilidad | Disponibilidad dependiente de la empresa |
+| ------------- | ------------- |
 | Objetivos | Como es el administrador, deberá poseer los conocimientos necesarios para poder resolver dudas de los usuarios finales, entre otros requisitos |
 
 ## Identificación de los interesados
