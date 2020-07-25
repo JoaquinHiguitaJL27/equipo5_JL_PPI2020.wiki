@@ -9,7 +9,7 @@
 
 En Medellín es muy común ver mascotas abandonadas, las cuales han pasado por el maltrato y el mal cuidado de sus dueños, puesto que un animal domesticado no es capaz de defenderse por sí solo debido a que perdió su instinto salvaje.  Las mascotas necesitan ayuda para alimentarse, tener un buen aseo y en si otras cosas como las medicinas necesarias, En resultado a esto se tiene la necesidad de aumentar la información sobre cuidado de los animales y hacer caer en cuenta de todo lo que sufren las mascotas enfermas, maltratadas y abandonadas.
 
-# Identificación de los interesados
+## Identificación de los interesados
 
 | Interesado N°1 | Descripción |
 | --- | --- |
@@ -52,7 +52,7 @@ En Medellín es muy común ver mascotas abandonadas, las cuales han pasado por e
 ### Visión
 Es un servicio para veterinarias del área metropolitana que desean apoyar las personas que poseen mascotas aportándole cuidados y sugerencias para el cuidado de su animal, se llama PetSociety y es una app que permitirá un contacto directo entre una veterinaria y un usuario, busca informar a los usuarios sobre los cuidados y supervisiones físicas y emocionales que deben tener las mascotas, permite seleccionar si su mascota es perro o gato y ya te muestra varios tipos de cuidados y sugerencias, luego tendrás un chat directo con el administrador.
 
-### Interesados
+## Interesados
 
 * ### Veterinarias:
 Usuario interesado en utilizar la aplicación para ayudar a dueños de mascotas con más efectividad. 
@@ -63,7 +63,7 @@ Usuario que recibe la información dada por la veterinaria para poder saber cuan
 * ### Administradores:
 Un conjunto de individuos que conformarían el equipo de soporte de la app.
 
-### Necesidades
+## Necesidades
 
 * Crear un aplicativo para dar ayudas a los usuarios con mascotas
 
@@ -71,7 +71,7 @@ Un conjunto de individuos que conformarían el equipo de soporte de la app.
 
 * Mejorar el conocimiento que poseen las personas sobre el cuidado de los animales
 
-### Características del Producto 
+## Características del producto 
 
 * Permite crear un  calendario para tener control de la mascota
 
@@ -82,7 +82,7 @@ Un conjunto de individuos que conformarían el equipo de soporte de la app.
 * Permite crear reuniones sincrónicas con la veterinaria para unas ayudas más concretas, en el horario establecido de trabajo.
 * Brinda ayuda por medio de vídeos, para que la información sea recibida de la manera correcta
 
-### Beneficios
+## Beneficios
 
 * Brindar ayudas para los usuarios con las mascotas.
 
@@ -92,7 +92,7 @@ Un conjunto de individuos que conformarían el equipo de soporte de la app.
 
 * Concientizar a las personas de que los animales también tienen sentimientos.
 
-### Validaciones
+## Validaciones
 
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Foto%20validacion%20con%20usuarios.PNG)
 
