@@ -35,7 +35,7 @@ En Medellín es muy común ver mascotas abandonadas, las cuales han pasado por e
 | Disponibilidad | Disponibilidad dependiente del usuario |
 | Objetivos | Como es el usuario su objetivo es poder ingresar a la aplicación y ter una buena experiencia con las funciones que contiene |
 
-| Interesado N°2 | Descripción |
+| Interesado N°3 | Descripción |
 | --- | --- |
 | Nombre | Equipo de soporte |
 | Función | Administrador del sistema |
