@@ -41,7 +41,7 @@ En Medellín es muy común ver mascotas abandonadas, las cuales han pasado por e
 | Función | Administrador del sistema |
 | Relevancia | Alta |
 | Rol en el sistema | Controlar la aplicación, actualizar software, arreglo de errores y controlar información |
-| Contacto | Pet.society@gmail.com  |
+| Contacto | petsocietyppi@gmail.com  |
 | Responsabilidades | Administrar la aplicación, estar al pendiente de su funcionamiento y ver que no haya problemas con la comunicación empresa – usuario, además de manejar la base de datos y actualizaciones |
 | Conocimientos | El correcto funcionamiento de la aplicación, además de que su uso sea sencillo |
 | Disponibilidad | Disponibilidad dependiente de la empresa |
