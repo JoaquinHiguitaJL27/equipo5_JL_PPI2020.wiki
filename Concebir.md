@@ -11,7 +11,7 @@ En Medellín es muy común ver mascotas abandonadas, las cuales han pasado por e
 
 
 | Identificación de los interesados | PetSociety |
-|     :---:      ||     :---:      |
+| --- || --- |
 | Nombre | Veterinario |
 | Función | Administrador del sistema |
 | Relevancia | Alta |
