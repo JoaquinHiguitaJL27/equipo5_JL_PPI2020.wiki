@@ -16,6 +16,11 @@ En Medellín es muy común ver mascotas abandonadas, las cuales han pasado por e
 | Función | Muestra las diferencias de archivo que **no han sido** preparadas |
 | Relevancia | Enumera todos los archivos *nuevos o modificados* |
 | Rol en el sistema | Muestra las diferencias de archivo que **no han sido** preparadas |
+| Contacto | Enumera todos los archivos *nuevos o modificados* |
+| Responsabilidades | Muestra las diferencias de archivo que **no han sido** preparadas |
+| Conocimientos | Enumera todos los archivos *nuevos o modificados* |
+| Disponibilidad | Muestra las diferencias de archivo que **no han sido** preparadas |
+| Objetivos | Muestra las diferencias de archivo que **no han sido** preparadas |
 
 ## Identificación de los interesados
 
