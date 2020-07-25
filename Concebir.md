@@ -14,6 +14,8 @@ En Medellín es muy común ver mascotas abandonadas, las cuales han pasado por e
 | --- | --- |
 | Nombre | Enumera todos los archivos *nuevos o modificados* |
 | Función | Muestra las diferencias de archivo que **no han sido** preparadas |
+| Relevancia | Enumera todos los archivos *nuevos o modificados* |
+| Rol en el sistema | Muestra las diferencias de archivo que **no han sido** preparadas |
 
 ## Identificación de los interesados
 
