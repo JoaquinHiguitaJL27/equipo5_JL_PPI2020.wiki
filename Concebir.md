@@ -10,7 +10,7 @@
 En Medellín es muy común ver mascotas abandonadas, las cuales han pasado por el maltrato y el mal cuidado de sus dueños, puesto que un animal domesticado no es capaz de defenderse por sí solo debido a que perdió su instinto salvaje.  Las mascotas necesitan ayuda para alimentarse, tener un buen aseo y en si otras cosas como las medicinas necesarias, En resultado a esto se tiene la necesidad de aumentar la información sobre cuidado de los animales y hacer caer en cuenta de todo lo que sufren las mascotas enfermas, maltratadas y abandonadas.
 
 
-| Identificación de los interesados |
+
 | ------------- | ------------- |
 | Nombre | Veterinario |
 | ------------- | ------------- |
