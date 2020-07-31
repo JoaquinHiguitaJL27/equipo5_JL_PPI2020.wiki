@@ -60,14 +60,9 @@ Como usuario quiero poder crearles perfiles a todas mis mascotas para poder llev
 * Como usuario quiero poder visualizar productos disponibles para la mascota registrada para poder comprar y darles gustos a mis mascotas
 
 ## Mapa de historias de usuario
-| Buscar producto | Ver resultados | Ver detalle del producto | Agrega producto al carrito | Ver carrito de compras | Login en la pagina | Registro de usuario | Pagar producto |
+| Buscar producto |  |  | Agrega producto al carrito |  | Acceso de usuarios |  | Pagar producto |
 | --- | --- | --- | --- | --- | --- | --- | --- | 
 | Buscar producto | Ver resultados | Ver detalle del producto | Agrega producto al carrito | Ver carrito de compras | Login en la pagina | Registro de usuario | Pagar producto |
-| Buscar producto | Ver resultados | Ver detalle del producto | Agrega producto al carrito | Ver carrito de compras | Login en la pagina | Registro de usuario | Pagar producto |
-| Buscar producto | Ver resultados | Ver detalle del producto | Agrega producto al carrito | Ver carrito de compras | Login en la pagina | Registro de usuario | Pagar producto |
-| Buscar producto | Ver resultados | Ver detalle del producto | Agrega producto al carrito | Ver carrito de compras | Login en la pagina | Registro de usuario | Pagar producto |
-| Buscar producto | Ver resultados | Ver detalle del producto | Agrega producto al carrito | Ver carrito de compras | Login en la pagina | Registro de usuario | Pagar producto |
-| Buscar producto | Ver resultados | Ver detalle del producto | Agrega producto al carrito | Ver carrito de compras | Login en la pagina | Registro de usuario | Pagar producto |
-| Buscar producto | Ver resultados | Ver detalle del producto | Agrega producto al carrito | Ver carrito de compras | Login en la pagina | Registro de usuario | Pagar producto |
-| Buscar producto | Ver resultados | Ver detalle del producto | Agrega producto al carrito | Ver carrito de compras | Login en la pagina | Registro de usuario | Pagar producto |
-| Buscar producto | Ver resultados | Ver detalle del producto | Agrega producto al carrito | Ver carrito de compras | Login en la pagina | Registro de usuario | Pagar producto |
+| Buscar producto eligiendo categorías | Ver listado de productos según búsqueda | Ver detalle del producto | Ver información general del producto | Agregar producto al carrito de compras | Ver información de productos en el carrito de compras | Login con usuario y contraseña | Registro con email, usuario y contraseña |
+| Buscar mascota en la barra de búsqueda | Ver resultados | Ver detalle del producto | Agrega producto al carrito | Ver carrito de compras | Login en la pagina | Registro de usuario | Pagar producto |
+
