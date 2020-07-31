@@ -60,4 +60,14 @@ Como usuario quiero poder crearles perfiles a todas mis mascotas para poder llev
 * Como usuario quiero poder visualizar productos disponibles para la mascota registrada para poder comprar y darles gustos a mis mascotas
 
 ## Mapa de historias de usuario
-
+| Buscar producto |  |
+| --- | --- |
+| Buscar producto | Ver resultados | Ver detalle del producto | Agrega producto al carrito | Ver carrito de compras | Login en la pagina | Registro de usuario | Pagar producto |
+| Buscar producto eligiendo categorías | Administrador del sistema |
+| Buscar mascota en la barra de búsqueda | Alta |
+| Rol en el sistema | Controlar la aplicación en cuanto a su cargo |
+| Contacto | nombreempresa@gmail.com  |
+| Responsabilidades | Administrar la aplicación, brindar ayuda informativa a los dueños de mascotas y vender sus productos |
+| Conocimientos | El conocimiento que este aporta sobre el cuidado y necesidades de las mascotas  |
+| Disponibilidad | Disponibilidad dependiente de la empresa |
+| Objetivos | Como es el administrador, deberá poseer los conocimientos necesarios para poder resolver dudas de los usuarios finales, entre otros requisitos |
