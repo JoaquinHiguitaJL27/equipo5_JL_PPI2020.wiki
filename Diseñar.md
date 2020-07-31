@@ -21,7 +21,7 @@ Como usuario quiero poder crearles perfiles a todas mis mascotas para poder llev
 
 
 ## Criterios de aceptación de los usuarios
-
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Criteriosdeaceptacion.png)
 ### Historia de usuario 1
 * Como usuario quiero poder registrarme en la app para tener acceso a todo lo que nos brinda la app
 * Como dueño de mi mascota quiero poder registrar a mi mascota para que le hagan su debido seguimiento
@@ -59,4 +59,5 @@ Como usuario quiero poder crearles perfiles a todas mis mascotas para poder llev
 * Como usuario quiero poder visualizar recomendaciones sobre el tipo de mascota registrada para poder saber qué hacer con mi mascota u ver si es mejor llevarla a una veterinaria en presencial, etc
 * Como usuario quiero poder visualizar productos disponibles para la mascota registrada para poder comprar y darles gustos a mis mascotas
 
+## Mapa de historias de usuario
 
