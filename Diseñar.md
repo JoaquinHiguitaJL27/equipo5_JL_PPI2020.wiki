@@ -3,7 +3,7 @@
 ## Prototipo de baja fidelidad
 
 ## Historia de usuario
-
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historiadeusuario.png)
 ### Historia de usuario 1
 Como dueño de una mascota quiero recibir notificaciones de lo que debo realizar con ella para poder tener un buen seguimiento 
 
