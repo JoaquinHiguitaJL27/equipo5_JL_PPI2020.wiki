@@ -61,7 +61,7 @@ Como usuario quiero poder crearles perfiles a todas mis mascotas para poder llev
 
 ## Mapa de historias de usuario
 | Buscar producto | Ver resultados | Ver detalle del producto | Agrega producto al carrito | Ver carrito de compras | Login en la pagina | Registro de usuario | Pagar producto |
-| --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- | 
 | Buscar producto | Ver resultados | Ver detalle del producto | Agrega producto al carrito | Ver carrito de compras | Login en la pagina | Registro de usuario | Pagar producto |
 | Buscar producto | Ver resultados | Ver detalle del producto | Agrega producto al carrito | Ver carrito de compras | Login en la pagina | Registro de usuario | Pagar producto |
 | Buscar producto | Ver resultados | Ver detalle del producto | Agrega producto al carrito | Ver carrito de compras | Login en la pagina | Registro de usuario | Pagar producto |
