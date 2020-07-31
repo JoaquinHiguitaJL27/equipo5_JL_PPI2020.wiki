@@ -46,11 +46,11 @@ Como usuario quiero poder crearles perfiles a todas mis mascotas para poder llev
 * Como veterinario quiero tener comprobar que los usuarios son reales y si necesitan el servicio para que la veterinaria no pierda tiempo
 
 ### Historia de usuario 4
-* Como veterinario quiero poder permitir añadir productos al carrito de compras para que compren objetos para sus mascotas
-* Como veterinario quiero poder permitir ver la información del producto y el precio para poder asimilar presupuestos
-* Como veterinario quiero poder visualizar los productos disponibles en verde y con su etiqueta para que no haya inconvenientes con la clientela
-* Como veterinario quiero poder visualizar los productos agotados en rojo y con su etiqueta para evitar malentendidos
-* Como veterinario quiero poder visualizar recomendaciones del producto y su respectivo uso para que la gente sepa bien que es en realidad el producto
+* Permitir añadir productos al carrito de compras para que compren objetos para sus mascotas
+* Permitir ver la información del producto y el precio para poder asimilar presupuestos
+* Visualizar los productos disponibles en verde y con su etiqueta para que no haya inconvenientes con la clientela
+* Visualizar los productos agotados en rojo y con su etiqueta para evitar malentendidos
+* Visualizar recomendaciones del producto y su respectivo uso para que la gente sepa bien que es en realidad el producto
 
 ### Historia de usuario 5
 * Como usuario quiero poder permitir organizar la información deseada de la mascota para tener un seguimiento más seguro
@@ -64,6 +64,6 @@ Como usuario quiero poder crearles perfiles a todas mis mascotas para poder llev
 | --- | --- | --- | --- | --- | --- | --- | --- | 
 | **Buscar producto** | **Ver resultados** | **Ver detalle del producto** | **Agrega producto al carrito** | **Ver carrito de compras** | **Login en la pagina** | **Registro de usuario** | **Pagar producto** |
 | **Buscar producto eligiendo categorías** | **Ver listado de productos según búsqueda** | **Ver información general del producto** | **Agregar producto al carrito de compras** | **Ver información de productos en el carrito de compras** | **Login con usuario y contraseña** | **Registro con email, usuario y contraseña** | **Agregar método de pago (Tarjeta débito o crédito u otro)** |
-| **Buscar mascota en la barra de búsqueda** |  | **Ver comentarios y calificación del producto** |  |  | **Login con facebook** | **Registro con facebook** | **Pagar con un método de pago guardado** |
+| **Buscar producto según la mascota** |  | **Ver comentarios y calificación del producto** |  |  | **Login con facebook** | **Registro con facebook** | **Pagar con un método de pago guardado** |
 |  |  |  |  |  |  |  | **Pago contra entrega (si está en cerca al barrio de la vetenaria)** |
 
