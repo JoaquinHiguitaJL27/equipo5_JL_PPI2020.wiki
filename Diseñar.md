@@ -62,7 +62,7 @@ Como usuario quiero poder crearles perfiles a todas mis mascotas para poder llev
 ## Mapa de historias de usuario
 | Buscar producto |  |  | Agrega producto al carrito |  | Acceso de usuarios |  | Pagar producto |
 | --- | --- | --- | --- | --- | --- | --- | --- | 
-| Buscar producto | Ver resultados | Ver detalle del producto | Agrega producto al carrito | Ver carrito de compras | Login en la pagina | Registro de usuario | Pagar producto |
+| **Buscar producto** | **Ver resultados** | **Ver detalle del producto** | **Agrega producto al carrito** | **Ver carrito de compras** | **Login en la pagina** | **Registro de usuario** | **Pagar producto** |
 | Buscar producto eligiendo categorías | Ver listado de productos según búsqueda | Ver información general del producto | Agregar producto al carrito de compras | Ver información de productos en el carrito de compras | Login con usuario y contraseña | Registro con email, usuario y contraseña | Agregar método de pago (Tarjeta débito o crédito u otro) |
 | Buscar mascota en la barra de búsqueda |  | Ver comentarios y calificación del producto |  |  | Login con facebook | Registro con facebook | Pagar con un método de pago guardado |
 |  |  |  |  |  |  |  | Pago contra entrega (si está en cerca al barrio de la vetenaria) |
