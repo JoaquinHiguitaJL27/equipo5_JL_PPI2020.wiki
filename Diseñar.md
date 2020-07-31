@@ -39,7 +39,7 @@ Como usuario quiero poder crearles perfiles a todas mis mascotas para poder llev
 * Como usuario quiero poder proporcionar información en casos de emergencia para que mi mascota sea tratada
 
 ### Historia de usuario 3
-* Como veterinario quiero poder visualizar un color diferente para cada dueño del área metropolitana para saber diferenciar entre clientes
+* Como veterinario quiero poder visualizar un color diferente para cada dueño en diferentes barrios del área metropolitana para saber tener en cuenta la distancia a la hora del domicilio.
 * Como veterinario quiero poder visualizar el nombre y sus respectivas mascotas para saber que responder o recomendar cuando ese usuario en concreto escriba a la veterinaria
 * Como veterinario quiero poder permitir ponerse en contacto con los dueños para resolver dudas y que todo quede más claro
 * Como veterinario quiero tener permitir crear una base de datos para cada usuario
