@@ -64,6 +64,15 @@ Como usuario quiero poder crearles perfiles a todas mis mascotas para poder llev
 
 ## Metodología OOUX
 
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Flujo%20de%20tareas%201.0.PNG)
+
 ## Flujo de tareas
 
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Flujo%20tarea%201.PNG)
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Flujo%20tarea%202.PNG)
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Flujo%20tarea%203.PNG)
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Flujo%20tarea%204.PNG)
 
