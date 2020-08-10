@@ -62,3 +62,8 @@ Como usuario quiero poder crearles perfiles a todas mis mascotas para poder llev
 | **Buscar producto según la mascota** |  | **Ver comentarios y calificación del producto** |  |  | **Login con facebook** | **Registro con facebook** | **Pagar con un método de pago guardado** |
 |  |  |  |  |  |  |  | **Pago contra entrega (si está cerca al barrio de la veterinaria)** |
 
+## Metodología OOUX
+
+## Flujo de tareas
+
+
