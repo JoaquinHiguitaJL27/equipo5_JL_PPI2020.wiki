@@ -68,11 +68,22 @@ Como usuario quiero poder crearles perfiles a todas mis mascotas para poder llev
 
 ## Flujo de tareas
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Flujo%20tarea%201.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historia%20tarea%201.PNG)
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Flujo%20tarea%202.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historia%20tarea%202.PNG)
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Flujo%20tarea%203.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historia%20tarea%203.PNG)
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Flujo%20tarea%204.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historia%20tarea%204.PNG)
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historia%20tarea%205.PNG)
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historia%20tarea%206.PNG)
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historia%20tarea%207.PNG)
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historia%20tarea%208.PNG)
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historia%20tarea%209.PNG)
+
 
