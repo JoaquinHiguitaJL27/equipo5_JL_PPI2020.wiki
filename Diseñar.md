@@ -51,6 +51,39 @@ Como usuario quiero poder crearles perfiles a todas mis mascotas para poder llev
 * Visualizar recomendaciones sobre el tipo de mascota registrada para poder saber qué hacer con mi mascota u ver si es mejor llevarla a una veterinaria en presencial, etc
 * Visualizar productos disponibles para la mascota registrada para poder comprar y darles gustos a mis mascotas
 
+### Historia de usuario 6
+Como usuario quiero poder ingresar con Facebook o con Gmail a la app para tener variedad de ingresos
+### Criterios de aceptación
+* Visualizar pantalla para ingresos de cuenta de Gmail o Facebook
+* Comprobar información de la cuenta para saber si se puede registrar con dicha cuenta
+* Visualizar permisos que se le dan a la app
+* Permitir elegir que permisos se le dan a la app
+
+### Historia de usuario 7
+Como usuario quiero tener una sección de adopciones para tener mayor facilidad a la hora de encontrar la sección
+### Criterios de aceptación
+* Permitir hablar con el dueño de la mascota en adopción por medio de la app
+* Visualizar alternativas de contacto con el dueño 
+* Visualizar en color rojo si el contacto no se encuentra disponible
+* Visualizar en color verde si el contacto se encuentra disponible 
+* Permitir adjuntar documentos y archivos multimedia 
+
+### Historia de usuario 8
+Como usuario quiero tener acceso a una sección donde pueda tener información tanto visual como escrita para las necesidades de mi mascota
+### Criterios de aceptación
+* Permitir buscar necesidad en la que necesita ayuda
+* Visualizar vídeo explicativo 
+* Permitir ver información escrita sobre la necesidad 
+* Permitir ver por separado consejos de gatos y perros
+
+### Historia de usuario 8
+Como usuario quiero poder cambiar la privacidad de mi información para sentirme más seguro en la app
+### Criterios de aceptación
+* Permitir cambiar quien puede ver su información
+* Permitir visualizar los datos que se presentan en su perfil
+* Permitir evitar dar información privada para la creación del perfil
+* Permitir eliminar cuenta en el momento que desee
+
 ## Criterios de aceptación de los usuarios
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Criteriosdeaceptacion.png)
 
