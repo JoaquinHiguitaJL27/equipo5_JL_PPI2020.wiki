@@ -135,4 +135,4 @@ Como usuario quiero poder cambiar la privacidad de mi información para sentirme
 
 ## Validación de usuarios
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Validaci%C3%B3n%20Usuarios%20Segundo%20cuadranre.xlsx)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Foto%20validacion%20cuadrante%202.PNG)
