@@ -88,12 +88,24 @@ Como usuario quiero poder cambiar la privacidad de mi información para sentirme
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Criteriosdeaceptacion.png)
 
 ## Mapa de historias de usuario
-| Buscar producto |  |  | Agrega producto al carrito |  | Acceso de usuarios |  | Pagar producto |
-| --- | --- | --- | --- | --- | --- | --- | --- | 
-| **Buscar producto** | **Ver resultados** | **Ver detalle del producto** | **Agrega producto al carrito** | **Ver carrito de compras** | **Login en la pagina** | **Registro de usuario** | **Pagar producto** |
-| **Buscar producto eligiendo categorías** | **Ver listado de productos según búsqueda** | **Ver información general del producto** | **Agregar producto al carrito de compras** | **Ver información de productos en el carrito de compras** | **Login con usuario y contraseña** | **Registro con email, usuario y contraseña** | **Agregar método de pago (Tarjeta débito o crédito u otro)** |
-| **Buscar producto según la mascota** |  | **Ver comentarios y calificación del producto** |  |  | **Login con facebook** | **Registro con facebook** | **Pagar con un método de pago guardado** |
-|  |  |  |  |  |  |  | **Pago contra entrega (si está cerca al barrio de la veterinaria)** |
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Mapa1.PNG)
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Mapa2.PNG)
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Mapa3.PNG)
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Mapa4.PNG)
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Mapa5.PNG)
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Mapa6.PNG)
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Mapa7.PNG)
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Mapa8.PNG)
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Mapa9.PNG)
 
 ## Metodología OOUX
 
