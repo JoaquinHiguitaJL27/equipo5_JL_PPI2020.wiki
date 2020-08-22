@@ -132,3 +132,7 @@ Como usuario quiero poder cambiar la privacidad de mi información para sentirme
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historia%20tarea%209.PNG)
 
 [Prototipo de alta fidelidad](https://marvelapp.com/prototype/5ahjg6e)
+
+## Validación de usuarios
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Validaci%C3%B3n%20Usuarios%20Segundo%20cuadranre.xlsx)
