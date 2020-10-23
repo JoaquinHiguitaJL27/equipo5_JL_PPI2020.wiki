@@ -6,6 +6,10 @@
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Mitad.jpeg)
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Parte%20abajo.jpeg)
 
+## Modelo relación
+
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/modelo%20relacional.jpeg)
+
 ## Inventario servicios Backend
 
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/inventario%20definicion%20servicios%20bakend%201.png)
