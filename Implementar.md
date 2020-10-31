@@ -17,6 +17,7 @@
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/inventario%20definicion%20servicios%20bakend%203.png)
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Producto.JPG)
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/inventario%20definicion%20servicios%20bakend%205.png)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/BorrarVet.JPG)
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/inventario%20definicion%20servicios%20bakend%206.png)
 
 
