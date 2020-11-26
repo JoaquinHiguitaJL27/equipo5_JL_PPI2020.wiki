@@ -14,8 +14,8 @@
 
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Registro.JPG)
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Segundo.JPG)
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Backend3.png)
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Delete.png)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Tercero.JPG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Cuarto.JPG)
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Producto.JPG)
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/inventario%20definicion%20servicios%20bakend%205.png)
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/BorrarVet.JPG)
