@@ -8,7 +8,7 @@
 
 ## Modelo relación
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Modelo.PNG)
+![](https://drive.google.com/file/d/1n_okgNPliDSo9pUNMwA3eiaQcEelUEox/view?usp=sharing)
 
 ## Inventario servicios Backend
 
