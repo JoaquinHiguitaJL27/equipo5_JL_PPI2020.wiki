@@ -1,18 +1,18 @@
 # PetSociety
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Logopa.jpeg)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Logopa.jpeg)
 
 ## Diagrama de Espina de Pescado
 
 ![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Espina%20de%20pescado2.0.PNG)
 ## Declaración de la situación del problema
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Declaracionsituaciondelproblema.jpg)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Declaracionsituaciondelproblema.jpg)
 
 En Medellín es muy común ver mascotas abandonadas, las cuales han pasado por el maltrato y el mal cuidado de sus dueños, puesto que un animal domesticado no es capaz de defenderse por sí solo debido a que perdió su instinto salvaje.  Las mascotas necesitan ayuda para alimentarse, tener un buen aseo y en si otras cosas como las medicinas necesarias, En resultado a esto se tiene la necesidad de aumentar la información sobre cuidado de los animales y hacer caer en cuenta de todo lo que sufren las mascotas enfermas, maltratadas y abandonadas.
 
 ## Identificación de los interesados
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Interesados.jpg)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Interesados.jpg)
 
 | Interesado N°1 | Descripción |
 | --- | --- |
@@ -97,5 +97,5 @@ Un conjunto de individuos que conformarían el equipo de soporte de la app.
 
 ## Validaciones
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Foto%20validacion%20con%20usuarios.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Foto%20validacion%20con%20usuarios.PNG)
 
