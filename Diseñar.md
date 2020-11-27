@@ -1,9 +1,9 @@
 # **PetSociety**
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Logopa.jpeg)
-## Prototipo de baja fidelidad
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Logopa.jpeg)
+
 [Prototipo PetSociety](https://marvelapp.com/prototype/5ahjg6e)
 ## Historia de usuario
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historiadeusuario.png)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Historiadeusuario.png)
 ### Historia de usuario 1
 Como dueño de una mascota quiero recibir notificaciones de lo que debo realizar con ella para poder tener un buen seguimiento 
 ### Criterios de aceptación
@@ -85,54 +85,54 @@ Como usuario quiero poder cambiar la privacidad de mi información para sentirme
 * Permitir eliminar cuenta en el momento que desee
 
 ## Criterios de aceptación de los usuarios
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Criteriosdeaceptacion.png)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Criteriosdeaceptacion.png)
 
 ## Mapa de historias de usuario
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Mapa1.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Mapa1.PNG)
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Mapa2.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Mapa2.PNG)
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Mapa3.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Mapa3.PNG)
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Mapa4.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Mapa4.PNG)
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Mapa5.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Mapa5.PNG)
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Mapa6.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Mapa6.PNG)
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Mapa7.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Mapa7.PNG)
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Mapa8.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Mapa8.PNG)
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Mapa9.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Mapa9.PNG)
 
 ## Metodología OOUX
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Flujo%20de%20tareas%201.0.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Flujo%20de%20tareas%201.0.PNG)
 
 ## Flujo de tareas
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historia%20tarea%201.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Historia%20tarea%201.PNG)
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historia%20tarea%202.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Historia%20tarea%202.PNG)
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historia%20tarea%203.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Historia%20tarea%203.PNG)
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historia%20tarea%204.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Historia%20tarea%204.PNG)
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historia%20tarea%205.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Historia%20tarea%205.PNG)
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historia%20tarea%206.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Historia%20tarea%206.PNG)
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historia%20tarea%207.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Historia%20tarea%207.PNG)
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historia%20tarea%208.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Historia%20tarea%208.PNG)
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Historia%20tarea%209.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Historia%20tarea%209.PNG)
 
 [Prototipo de alta fidelidad](https://marvelapp.com/prototype/5ahjg6e)
 
 ## Validación de usuarios
 
-![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/Foto%20validacion%20cuadrante%202.PNG)
+![](https://github.com/JoaquinHiguitaJL27/equipo5_JL_PPI2020/blob/master/imagenesJL/Foto%20validacion%20cuadrante%202.PNG)
